@@ -5,7 +5,7 @@
 Mỗi tập trên Page là một bài nói mẫu ngắn do giọng chuẩn Nhật đọc chậm và rõ. Tài liệu của tập gồm 3 thứ, nằm chung một thư mục:
 
 - **PDF bài học** — chữ Nhật kèm furigana, nghĩa tiếng Việt, các lỗi người Việt hay mắc và bài tập nói trong ngày.
-- **File nghe MP3** — chính là phần giọng đọc trong video của tập, tách riêng để bạn nghe lại khi đi đường.
+- **File nghe MP3** — chính là phần đọc mẫu trong video của tập, tách riêng để bạn nghe lại khi đi đường.
 - **Transcript** — kịch bản bài nói mẫu, có furigana và nghĩa từng câu.
 
 ## Cách luyện một bài
@@ -23,5 +23,3 @@ Mỗi tập trên Page là một bài nói mẫu ngắn do giọng chuẩn Nhậ
 | 01 | Tự giới thiệu trong 30 giây | [Mở thư mục](series-a-cong-so-thuyet-trinh/bai-01-tu-gioi-thieu-30-giay/) |
 
 Các series tiếp theo — giao tiếp đời sống ở Nhật, phỏng vấn & xin việc, du lịch & dịch vụ, xã giao & văn hóa — sẽ mở dần trên Page, và tài liệu được cập nhật vào kho này theo từng tập đã phát.
-
-Giọng đọc trong các tập là giọng tổng hợp VOICEVOX; tên giọng cụ thể được ghi trong transcript của từng bài.

@@ -36,5 +36,3 @@ Nghe file `bai-01-nghe-mau.mp3`, đọc theo dấu ngắt ｜ và nhại lại t
 1. Nghe hết một lượt, chưa cần đọc theo.
 2. Nghe từng câu, nhại lại 3 lần theo dấu ngắt, bắt chước nhịp và ngữ điệu.
 3. Thay nội dung câu 2–3 bằng công việc thật của bạn, ghi âm khoảng 30 giây và nghe lại.
-
-Giọng đọc: VOICEVOX:青山龍星 (giọng tổng hợp).
