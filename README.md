@@ -21,5 +21,10 @@ Mỗi tập trên Page là một bài nói mẫu ngắn do giọng chuẩn Nhậ
 | Bài | Tên bài | Tài liệu |
 |-----|---------|----------|
 | 01 | Tự giới thiệu trong 30 giây | [Mở thư mục](series-a-cong-so-thuyet-trinh/bai-01-tu-gioi-thieu-30-giay/) |
+| 02 | Đệm câu & mở đầu không gượng | [Mở thư mục](series-a-cong-so-thuyet-trinh/bai-02-dem-cau-mo-dau-khong-guong/) |
+| 03 | Giới thiệu dự án trong 1 phút | [Mở thư mục](series-a-cong-so-thuyet-trinh/bai-03-gioi-thieu-du-an-1-phut/) |
+| 04 | Kinh nghiệm & điểm mạnh | [Mở thư mục](series-a-cong-so-thuyet-trinh/bai-04-kinh-nghiem-diem-manh/) |
+| 05 | Nhịp, ngắt câu & nhấn giọng | [Mở thư mục](series-a-cong-so-thuyet-trinh/bai-05-nhip-ngat-cau-nhan-giong/) |
+| 06 | Kính ngữ vừa mức nơi công sở | [Mở thư mục](series-a-cong-so-thuyet-trinh/bai-06-kinh-ngu-vua-muc-cong-so/) |
 
 Các series tiếp theo — giao tiếp đời sống ở Nhật, phỏng vấn & xin việc, du lịch & dịch vụ, xã giao & văn hóa — sẽ mở dần trên Page, và tài liệu được cập nhật vào kho này theo từng tập đã phát.
