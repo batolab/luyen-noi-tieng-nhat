@@ -1,0 +1,27 @@
+# Luyện Nói Tiếng Nhật — Kho tài liệu của Page "Nói Tiếng Nhật Tự Nhiên"
+
+Đây là nơi Page **Nói Tiếng Nhật Tự Nhiên** (Facebook) đăng toàn bộ tài liệu học của từng tập podcast, để bạn tải về miễn phí và luyện lại bất cứ lúc nào.
+
+Mỗi tập trên Page là một bài nói mẫu ngắn do giọng chuẩn Nhật đọc chậm và rõ. Tài liệu của tập gồm 3 thứ, nằm chung một thư mục:
+
+- **PDF bài học** — chữ Nhật kèm furigana, nghĩa tiếng Việt, các lỗi người Việt hay mắc và bài tập nói trong ngày.
+- **File nghe MP3** — chính là phần giọng đọc trong video của tập, tách riêng để bạn nghe lại khi đi đường.
+- **Transcript** — kịch bản bài nói mẫu, có furigana và nghĩa từng câu.
+
+## Cách luyện một bài
+
+1. Xem video của tập trên Page và nghe hết một lượt.
+2. Mở PDF, đọc phần khung cấu trúc và mẫu câu cốt lõi.
+3. Nghe MP3, nhại theo từng câu 3 lần, rồi thay nội dung bằng việc thật của bạn và ghi âm lại.
+
+## Mục lục
+
+### Series A — Công sở & thuyết trình
+
+| Bài | Tên bài | Tài liệu |
+|-----|---------|----------|
+| 01 | Tự giới thiệu trong 30 giây | [Mở thư mục](series-a-cong-so-thuyet-trinh/bai-01-tu-gioi-thieu-30-giay/) |
+
+Các series tiếp theo — giao tiếp đời sống ở Nhật, phỏng vấn & xin việc, du lịch & dịch vụ, xã giao & văn hóa — sẽ mở dần trên Page, và tài liệu được cập nhật vào kho này theo từng tập đã phát.
+
+Giọng đọc trong các tập là giọng tổng hợp VOICEVOX; tên giọng cụ thể được ghi trong transcript của từng bài.
