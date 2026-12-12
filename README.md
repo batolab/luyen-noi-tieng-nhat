@@ -34,5 +34,6 @@ Mỗi tập trên Page là một bài nói mẫu ngắn do giọng chuẩn Nhậ
 | Bài | Tên bài | Tài liệu |
 |-----|---------|----------|
 | JP1000-01 (Bài 01/125) | Một ngày bận rộn | [Mở thư mục](series-1000-cum-cot-loi/jp1000-01-mot-ngay-ban-ron/) |
+| JP1000-02 (Bài 02/125) | Buổi sáng ở nhà | [Mở thư mục](series-1000-cum-cot-loi/jp1000-02-buoi-sang-o-nha/) |
 
 Các series tiếp theo — giao tiếp đời sống ở Nhật, phỏng vấn & xin việc, du lịch & dịch vụ, xã giao & văn hóa — sẽ mở dần trên Page, và tài liệu được cập nhật vào kho này theo từng tập đã phát.
