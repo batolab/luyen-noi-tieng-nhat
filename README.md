@@ -27,4 +27,12 @@ Mỗi tập trên Page là một bài nói mẫu ngắn do giọng chuẩn Nhậ
 | 05 | Nhịp, ngắt câu & nhấn giọng | [Mở thư mục](series-a-cong-so-thuyet-trinh/bai-05-nhip-ngat-cau-nhan-giong/) |
 | 06 | Kính ngữ vừa mức nơi công sở | [Mở thư mục](series-a-cong-so-thuyet-trinh/bai-06-kinh-ngu-vua-muc-cong-so/) |
 
+### Series 1000 cụm cốt lõi
+
+125 bài, mỗi bài 8 cụm dùng hằng ngày — học theo cách đoán trước, xem đáp án sau, rồi đặt câu thật của chính bạn. Mỗi bài gồm PDF (furigana + nghĩa + bài tập), file nghe MP3 và transcript.
+
+| Bài | Tên bài | Tài liệu |
+|-----|---------|----------|
+| JP1000-01 (Bài 01/125) | Một ngày bận rộn | [Mở thư mục](series-1000-cum-cot-loi/jp1000-01-mot-ngay-ban-ron/) |
+
 Các series tiếp theo — giao tiếp đời sống ở Nhật, phỏng vấn & xin việc, du lịch & dịch vụ, xã giao & văn hóa — sẽ mở dần trên Page, và tài liệu được cập nhật vào kho này theo từng tập đã phát.
