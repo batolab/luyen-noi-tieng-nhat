@@ -37,5 +37,6 @@ Mỗi tập trên Page là một bài nói mẫu ngắn do giọng chuẩn Nhậ
 | JP1000-02 (Bài 02/125) | Buổi sáng ở nhà | [Mở thư mục](series-1000-cum-cot-loi/jp1000-02-buoi-sang-o-nha/) |
 | JP1000-03 (Bài 03/125) | Gia đình và nhà cửa | [Mở thư mục](series-1000-cum-cot-loi/jp1000-03-gia-dinh-va-nha-cua/) |
 | JP1000-04 (Bài 04/125) | Thời gian trong ngày | [Mở thư mục](series-1000-cum-cot-loi/jp1000-04-thoi-gian-trong-ngay/) |
+| JP1000-05 (Bài 05/125) | Ăn uống hằng ngày | [Mở thư mục](series-1000-cum-cot-loi/jp1000-05-an-uong-hang-ngay/) |
 
 Các series tiếp theo — giao tiếp đời sống ở Nhật, phỏng vấn & xin việc, du lịch & dịch vụ, xã giao & văn hóa — sẽ mở dần trên Page, và tài liệu được cập nhật vào kho này theo từng tập đã phát.
