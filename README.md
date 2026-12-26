@@ -40,3 +40,11 @@ Mỗi tập trên Page là một bài nói mẫu ngắn do giọng chuẩn Nhậ
 | JP1000-05 (Bài 05/125) | Ăn uống hằng ngày | [Mở thư mục](series-1000-cum-cot-loi/jp1000-05-an-uong-hang-ngay/) |
 
 Các series tiếp theo — giao tiếp đời sống ở Nhật, phỏng vấn & xin việc, du lịch & dịch vụ, xã giao & văn hóa — sẽ mở dần trên Page, và tài liệu được cập nhật vào kho này theo từng tập đã phát.
+
+### Series 1 Khung – 6 Chuyện
+
+Mỗi tập một khung câu kể chuyện đời thường, sáu câu chuyện thật nằm trọn trong video trên Page, kèm phần tự làm. Thư mục này là bài tập mở rộng: PDF, file nghe MP3 và transcript.
+
+| Tập | Khung | Tài liệu |
+|-----|-------|----------|
+| KHUNG-01 | Định làm… nhưng cứ… | [Mở thư mục](series-1-khung-6-chuyen/khung-01-dinh-lam-nhung-cu/) |
